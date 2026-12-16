@@ -2,7 +2,7 @@
 
 A small software plant run by AI agents. An order goes in as plain text. Agents plan it, write the tests, write the code, review it, commit it and deliver a package. No person stands on the line.
 
-By [Brixero](https://brixero.com). This is our own working demo, not a client project. The orders are made up; the runs in `runs/` are real recorded runs.
+By [Brixero](https://brixero.com). This is our own working demo, not a client project. The sample orders are made up.
 
 ## The line
 
@@ -22,7 +22,7 @@ python3 server.py            # control room, http://127.0.0.1:8091
 python3 plant.py order-001   # or one order in the terminal
 ```
 
-Needs Python 3.9 or newer, git, and a signed-in [Claude Code](https://claude.com/claude-code) command line for new orders. The recorded runs open without it. Set `PLANT_MODEL` to change the model.
+Needs Python 3.9 or newer, git, and a signed-in [Claude Code](https://claude.com/claude-code) command line for new orders. Set `PLANT_MODEL` to change the model.
 
 ## Limits
 
