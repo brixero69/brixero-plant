@@ -1,0 +1,22 @@
+[
+ {
+  "id": "order-001",
+  "title": "Invoice total with VAT",
+  "text": "We need a function that takes invoice lines (quantity, unit price, VAT percent) and returns net, VAT and gross totals. Money must be exact to the cent, rounded half up per line. Reject negative quantities and an empty invoice."
+ },
+ {
+  "id": "order-002",
+  "title": "Clean up phone numbers",
+  "text": "Our CRM has Ukrainian phone numbers typed in every possible way: 067 123 45 67, +38(067)1234567, 380671234567. Turn each into +380671234567, return nothing when it cannot be a valid Ukrainian number, and remove duplicates from a list while keeping the order."
+ },
+ {
+  "id": "order-003",
+  "title": "Next free meeting slot",
+  "text": "Given busy intervals for a day, working hours and a meeting length in minutes, return the earliest free slot. Busy intervals can overlap and arrive unsorted. Return nothing when the day is full."
+ },
+ {
+  "id": "order-004",
+  "title": "Split a bill fairly",
+  "text": "Split a total amount in cents between people by weight. The parts must add up exactly to the total, leftover cents go to the largest remainders, ties go to whoever comes first. Reject negative weights and an empty list."
+ }
+]
